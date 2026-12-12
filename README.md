@@ -1,80 +1,70 @@
-# ⚡ EV Adoption Forecasting
+# EV Adoption Forecasting
 
-This project predicts **electric vehicle (EV) adoption trends** using historical data and machine learning. It provides **multi-year forecasts** of EV growth across counties/regions and lets you compare adoption patterns between areas.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Scikit--learn-Forecasting-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Streamlit-Interactive%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+</p>
 
-Built as part of a virtual internship on *Artificial Intelligence & Data Analytics with Green Skills* under the **AICTE – Skills4Future program**, in collaboration with **Shell India & Edunet Foundation**. 🌱🚗
+**What might the next few years of electric-vehicle adoption look like across different regions?**
 
----
+This project explores that question using historical EV population data and machine-learning forecasting. It was developed as part of the AICTE Skills4Future Green Skills internship programme with Edunet Foundation and Shell India.
 
-## 📌 Project Overview
-- **Objective** → Forecast EV adoption and analyze trends at a regional level  
-- **Approach** → Apply ML on EV population datasets to predict future growth  
-- **Key Features**
-  - Forecast EV adoption for a selected region
-  - Compare up to 3 regions side by side
-  - Visualize **historical vs predicted** trends
-  - Interactive Streamlit dashboard
+## Explore the dashboard
 
----
+### Overview and regional trends
+<img src="https://github.com/user-attachments/assets/ae145533-cfaf-4e89-a652-fe47b636f826" alt="EV adoption forecasting dashboard overview" width="100%">
 
-## 🛠️ Tech Stack
-- Python, Pandas, NumPy
-- Scikit-learn (modeling)
-- Plotly / Matplotlib (visualization)
-- Streamlit (web app)
-- Joblib / Pickle (model serialization)
+### Single-region forecast
+<img src="https://github.com/user-attachments/assets/1b81779f-0a27-4526-9371-05d875a17119" alt="Single region forecast" width="100%">
 
----
+### Compare regions
+<img src="https://github.com/user-attachments/assets/a1942895-91e3-454a-8efd-5261b25342e1" alt="Multi-region comparison" width="100%">
 
-**Note:** The app is flexible — on first run it asks you to map which columns are *Year*, *Region* and *EV Count*, so it works with different CSV schemas.
+## What you can explore
 
----
+- Forecast EV adoption for a selected region.
+- Compare up to three regions side by side.
+- View historical data alongside predicted trends.
+- Map input CSV columns for year, region and EV count, making the app adaptable to supported CSV schemas.
 
-## 🚀 Getting Started
-### 1) Clone and enter the repo
+## How it works
+
+```mermaid
+flowchart LR
+    A[Historical EV data] --> B[Select year, region and count columns]
+    B --> C[Prepare regional time series]
+    C --> D[Machine-learning forecast]
+    D --> E[Interactive Streamlit dashboard]
+    E --> F[Regional trends and comparisons]
+```
+
+## Technology
+
+Python · Pandas · NumPy · Scikit-learn · Plotly · Matplotlib · Streamlit · Joblib
+
+## Run locally
+
 ```bash
-git clone https://github.com/your-username/ev-adoption-forecasting.git
-cd ev-adoption-forecasting
-```
----
+git clone https://github.com/Shrushti77/EV_Charging_Pred.git
+cd EV_Charging_Pred
 
-### 2) Create a virtual environment (recommended)
-
-```
 python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
-```
----
-### 3) Install dependencies
-```
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+# macOS / Linux
+# source .venv/bin/activate
+
 pip install -r requirements.txt
-```
----
-### 4) Place data/model files (if not already present)
-
-- preprocessed_ev_data.csv
-- forecasting_ev_model.pkl (optional)
----
-
-### 5) Run the app
-```
 streamlit run app.py
 ```
+
+If the repository does not already include the required data/model artefacts, prepare the expected files described by the application: `preprocessed_ev_data.csv` and, optionally, `forecasting_ev_model.pkl`.
+
+## A note on interpretation
+
+Forecasts are model-based estimates from the available historical data, not guarantees of future adoption. Results depend on the dataset, selected columns and model assumptions.
+
 ---
 
-## 📈 Screenshots 
-<img width="1919" height="1006" alt="Screenshot 2025-08-25 071056" src="https://github.com/user-attachments/assets/ae145533-cfaf-4e89-a652-fe47b636f826" />
-
-## Single region forecast view
-<img width="1919" height="389" alt="Screenshot 2025-08-25 071807" src="https://github.com/user-attachments/assets/1b81779f-0a27-4526-9371-05d875a17119" />
-<img width="1899" height="1079" alt="Screenshot 2025-08-25 072022" src="https://github.com/user-attachments/assets/91328fe8-8581-4ee7-b1a9-456b4d466592" />
-
-## Multi-region comparison view
-<img width="1919" height="509" alt="Screenshot 2025-08-25 072152" src="https://github.com/user-attachments/assets/a1942895-91e3-454a-8efd-5261b25342e1" />
-<img width="1919" height="1079" alt="Screenshot 2025-08-25 072246" src="https://github.com/user-attachments/assets/41c621ce-4527-43b1-a0a3-184d91bb0bd7" />
-
-
-
+<p align="center"><strong>From historical signals to a view of the road ahead.</strong></p>
